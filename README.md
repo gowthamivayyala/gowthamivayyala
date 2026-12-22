@@ -1,16 +1,36 @@
-## Hi there 👋
 
-<!--
-**gowthamivayyala/gowthamivayyala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there! 👋 I'm Gowthami Vayyala
 
-Here are some ideas to get you started:
+### B.Tech Computer Science and Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an aspiring software engineer passionate about programming, problem-solving, and exploring new technologies.
+
+## 👩‍💻 About Me
+
+- 🎓 B.Tech CSE Student
+- 🌱 Currently learning Python and Data Structures & Algorithms.
+- ☕ Familiar with Java and C basics.
+- 🧩 Practising problem-solving through LeetCode.
+- 💡 Interested in exploring different areas of software engineering.
+- 🎯 Focused on improving my technical skills through consistent learning.
+
+## 🛠️ Languages & Skills
+
+- Python (Learning)
+- Java (Basics)
+- C (Basics)
+- Data Structures & Algorithms
+- Problem Solving
+- Git & GitHub (Learning)
+
+## 📚 Current Learning Goals
+
+- Strengthen programming fundamentals.
+- Practise DSA using Python.
+- Solve coding problems regularly.
+- Build practical software projects.
+- Explore software development technologies.
+
+## 🤝 Connect With Me
+
+- LinkedIn:(https://www.linkedin.com/in/gowthami-vayyala/)
