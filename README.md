@@ -1,5 +1,5 @@
 
-# Hi there! 👋 I'm Gowthami Vayyala
+# Hi there! 👋 I'm Vayyala Gowthami
 
 ### B.Tech Computer Science and Engineering Student
 
